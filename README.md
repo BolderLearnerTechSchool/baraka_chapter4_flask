@@ -1,5 +1,7 @@
 # Simple website to learn collaboration using GitHub
 
+![SimpleSite](/images/simple_website_github_collaboration.gif)
+
 Pages needed:
 
 - `index.html`
@@ -8,7 +10,7 @@ Pages needed:
 - `login.html`
 - `register.html`
 
-There is an images folder for all assets.
+There is an `images/` folder for all assets.
 
 **Pages done by the project owner:**
 
